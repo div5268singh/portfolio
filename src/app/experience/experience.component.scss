@@ -1,0 +1,55 @@
+.section-card {
+  padding: 2rem;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 24px;
+}
+
+.section-heading p {
+  margin: 0.5rem 0 0;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.timeline {
+  display: grid;
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.timeline-item {
+  padding: 1.5rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 18px;
+  background: #f8fafc;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.timeline-header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.timeline-header span {
+  color: #475569;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #475569;
+}
+
+li {
+  margin-bottom: 0.75rem;
+}

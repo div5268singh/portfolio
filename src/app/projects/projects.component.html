@@ -1,0 +1,17 @@
+<section class="panel section-card">
+  <div class="section-heading">
+    <h2>Projects</h2>
+    <p>Highlighted initiatives showcasing modernization, performance, and cloud-native delivery.</p>
+  </div>
+  <div class="project-grid">
+    <article *ngFor="let item of projects" class="project-card">
+      <div class="project-header">
+        <h3>{{ item.title }}</h3>
+        <span class="project-period">{{ item.period }}</span>
+      </div>
+      <ul>
+        <li *ngFor="let bullet of item.bullets">{{ bullet }}</li>
+      </ul>
+    </article>
+  </div>
+</section>

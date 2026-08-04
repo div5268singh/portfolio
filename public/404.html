@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting...</title>
+  <script>
+    // Redirect to index.html to allow Angular Router to handle the route
+    (function() {
+      // Get the path that was requested
+      const path = window.location.pathname.replace(/^\/portfolio/, '');
+      
+      // Store the path in sessionStorage
+      sessionStorage.redirect = path;
+      
+      // Redirect to root
+      window.location.href = '/portfolio/';
+    })();
+  </script>
+</head>
+<body>
+  Redirecting to portfolio...
+</body>
+</html>

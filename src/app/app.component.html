@@ -1,8 +1,20 @@
 <main class="portfolio-shell">
-  <app-hero [info]="data.personalInfo"></app-hero>
+  <header class="page-header">
+    <div class="brand">Divyanshu Singh</div>
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
 
-  <section class="grid-row">
-    <app-skills [skills]="data.skills"></app-skills>
+  <section id="about">
+    <app-hero [info]="data.personalInfo"></app-hero>
+  </section>
+
+  <section id="education" class="panel-stack">
     <app-education
       [education]="data.education"
       [certifications]="data.certifications"
@@ -10,6 +22,15 @@
     ></app-education>
   </section>
 
-  <app-experience [items]="data.experience"></app-experience>
-  <app-projects [projects]="data.projects"></app-projects>
+  <section id="skills" class="panel-stack">
+    <app-skills [skills]="data.skills"></app-skills>
+  </section>
+
+  <section id="experience">
+    <app-experience [items]="data.experience"></app-experience>
+  </section>
+
+  <section id="projects">
+    <app-projects [projects]="data.projects"></app-projects>
+  </section>
 </main>

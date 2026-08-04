@@ -5,23 +5,31 @@
   border-radius: 24px;
 }
 
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
+}
+
 .skill-group {
-  margin-bottom: 1.5rem;
+  padding: 1.35rem;
+  background: #f8fafc;
+  border-radius: 20px;
 }
 
 .skill-group h3 {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.65rem;
   font-size: 0.95rem;
   color: #1e293b;
 }
 
 .skill-group ul {
   margin: 0;
-  padding-left: 1.1rem;
+  padding-left: 1.15rem;
   color: #475569;
-  line-height: 1.75;
+  line-height: 1.6;
 }
 
 .skill-group li {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.3rem;
 }

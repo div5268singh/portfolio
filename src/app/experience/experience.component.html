@@ -5,13 +5,19 @@
   </div>
   <div class="timeline">
     <article *ngFor="let item of items" class="timeline-item">
-      <div class="timeline-header">
-        <h3>{{ item.title }}</h3>
-        <span>{{ item.period }}</span>
+      <div class="project-card-inner">
+        <div class="timeline-header">
+          <h3>{{ item.title }}</h3>
+          <span>{{ item.period }}</span>
+        </div>
+        <ul>
+          <li *ngFor="let bullet of item.bullets">{{ bullet }}</li>
+        </ul>
+        <div class="project-actions">
+          <a class="view" href="#">View</a>
+          <a class="details" href="#">Details</a>
+        </div>
       </div>
-      <ul>
-        <li *ngFor="let bullet of item.bullets">{{ bullet }}</li>
-      </ul>
     </article>
   </div>
 </section>

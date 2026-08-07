@@ -1,8 +1,10 @@
 <section class="panel achievements-panel">
   <h2>Education & Certifications</h2>
-  <ul>
-    <li *ngFor="let item of education">{{ item }}</li>
-  </ul>
+  <div class="achievements-list">
+    <article *ngFor="let item of education" class="education-card">
+      <p>{{ item }}</p>
+    </article>
+  </div>
   <div class="info-row">
     <div>
       <strong>Certifications</strong>

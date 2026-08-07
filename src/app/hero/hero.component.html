@@ -1,27 +1,38 @@
 <section class="hero-card">
-  <div class="hero-copy">
-    <p class="eyebrow">Portfolio</p>
-    <h1>{{ info.name }}</h1>
-    <p class="headline">{{ info.headline }}</p>
-    <p class="summary">{{ info.summary }}</p>
-    <div class="contact-grid">
-      <div>
-        <strong>Location</strong>
-        <span>{{ info.location }}</span>
+  <div class="hero-content">
+    <div class="hero-copy">
+      <p class="eyebrow">Portfolio</p>
+      <h1>{{ info.name }}<span class="name-accent">.</span></h1>
+      <p class="headline">{{ info.headline }}</p>
+      <p class="summary">{{ info.summary }}</p>
+
+      <div class="hero-actions">
+        <a class="cta" href="#projects">See Projects</a>
+        <a class="secondary" href="#experience">Experience</a>
+        <a class="ghost" href="/assets/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
       </div>
-      <div>
-        <strong>Phone</strong>
-        <a [href]="phoneHref" rel="nofollow noopener">{{ phoneDisplay }}</a>
-      </div>
-      <div>
-        <strong>Email</strong>
-        <a [href]="emailHref" rel="nofollow noopener">{{ emailDisplay }}</a>
+
+      <div class="contact-grid">
+        <div>
+          <strong>Location</strong>
+          <span>{{ info.location }}</span>
+        </div>
+        <div>
+          <strong>Email</strong>
+          <a [href]="emailHref" rel="nofollow noopener">{{ emailDisplay }}</a>
+        </div>
       </div>
     </div>
-    <a class="hero-action" href="#experience">View Experience</a>
+    <aside class="hero-panel panel">
+      <div class="badge">
+        <span>{{ info.yearsExperience }}</span>
+        <p>{{ info.focusTagline }}</p>
+      </div>
+      <div class="quick-links">
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+      </div>
+    </aside>
   </div>
-  <div class="hero-badge">
-    <span>{{ info.yearsExperience }}</span>
-    <p>{{ info.focusTagline }}</p>
-  </div>
+  <div class="bg-blob" aria-hidden="true"></div>
 </section>

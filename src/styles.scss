@@ -1,1 +1,55 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+  --bg-0: #0b1220;
+  --bg-1: #0f1724;
+  --card: rgba(255,255,255,0.04);
+  --muted: rgba(255,255,255,0.7);
+  --accent-1: linear-gradient(90deg,#7c3aed,#06b6d4);
+  --accent-2: linear-gradient(90deg,#06b6d4,#4f46e5);
+  --glass: rgba(255,255,255,0.03);
+  --shadow: 0 10px 30px rgba(2,6,23,0.6);
+}
+
+* { box-sizing: border-box; }
+html,body,#root { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(79,70,229,0.12), transparent), radial-gradient(900px 400px at 90% 90%, rgba(6,182,212,0.08), transparent), var(--bg-0);
+  color: white;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+a { color: inherit; }
+
+.app-shell {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 2rem auto 4rem;
+}
+
+/* utility panels */
+.panel {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 1.25rem;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+/* subtle animated gradient blob */
+.bg-blob {
+  position: absolute;
+  inset: -20% -10% auto auto;
+  width: 60vw;
+  height: 60vh;
+  background: radial-gradient(circle at 30% 30%, rgba(124,58,237,0.18), transparent 25%), radial-gradient(circle at 70% 70%, rgba(6,182,212,0.12), transparent 30%);
+  filter: blur(40px);
+  transform: translateZ(0);
+  pointer-events: none;
+}
+
+@media (max-width: 960px) {
+  .app-shell { width: calc(100% - 1.5rem); margin: 1rem auto 3rem; }
+}

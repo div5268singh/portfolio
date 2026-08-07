@@ -1,11 +1,13 @@
 <section class="panel skills-panel">
   <h2>Skills</h2>
   <div class="skills-list">
-    <section *ngFor="let skill of skills" class="skill-group">
-      <h3>{{ skill.category }}</h3>
-      <ul role="list">
-        <li *ngFor="let item of skill.items">{{ item }}</li>
-      </ul>
-    </section>
+    <article *ngFor="let skill of skills" class="skill-group">
+      <div class="project-card-inner">
+        <h3>{{ skill.category }}</h3>
+        <ul role="list">
+          <li *ngFor="let item of skill.items">{{ item }}</li>
+        </ul>
+      </div>
+    </article>
   </div>
 </section>

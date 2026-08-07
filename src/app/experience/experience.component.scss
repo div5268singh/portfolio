@@ -1,55 +1,27 @@
 .section-card {
-  padding: 2rem;
-  background: #ffffff;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  border-radius: 24px;
+  padding: 1rem;
+  background: transparent;
+  border: none;
 }
 
-.section-heading p {
-  margin: 0.5rem 0 0;
-  color: #64748b;
-  line-height: 1.7;
-}
+.section-heading p { margin: 0.4rem 0 0; color: rgba(255,255,255,0.85); line-height: 1.6; }
 
-.timeline {
-  display: grid;
-  gap: 1.75rem;
-  margin-top: 1.5rem;
-}
+.timeline { display: grid; gap: 1rem; margin-top: 1rem; }
 
 .timeline-item {
-  padding: 1.5rem;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  border-radius: 18px;
-  background: #f8fafc;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 0.9rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
-.timeline-header {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  align-items: flex-start;
-  margin-bottom: 1rem;
-}
+.timeline-item:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(2,6,23,0.6); }
 
-.timeline-header h3 {
-  margin: 0;
-  font-size: 1.05rem;
-  color: #0f172a;
-}
+.timeline-header { display:flex; justify-content:space-between; gap:0.6rem; align-items:flex-start; margin-bottom:0.6rem }
 
-.timeline-header span {
-  color: #475569;
-  font-size: 0.9rem;
-  white-space: nowrap;
-}
+.timeline-header h3 { margin:0; font-size:1rem; font-weight:700 }
+.timeline-header span { color:var(--muted); font-size:0.9rem }
 
-ul {
-  margin: 0;
-  padding-left: 1.2rem;
-  color: #475569;
-}
-
-li {
-  margin-bottom: 0.75rem;
-}
+ul { margin:0; padding-left:1.1rem; color: rgba(255,255,255,0.92) }
+li { margin-bottom:0.55rem }
